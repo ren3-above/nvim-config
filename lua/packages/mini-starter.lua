@@ -6,9 +6,8 @@ vim.pack.add({ 'https://github.com/nvim-mini/mini.starter' })
 --{ name = 'name', action = 'action', section = 'section' },
 
 local pinned_items = {
-  { name = 'Tasks',         action = 'cd ' .. todo_dir .. ' | Tuxedo',      section = 'Pinned Items' },
-  { name = 'Documents',     action = 'e ~/docs',                            section = 'Pinned Items' },
   { name = 'Source',        action = 'e ~/src',                             section = 'Pinned Items' },
+  { name = 'Documents',     action = 'e ~/Documents',                       section = 'Pinned Items' },
   { name = 'Neovim Config', action = 'e ~/.config/nvim',                    section = 'Pinned Items' },
   { name = 'srcML Tests',   action = 'e ~/src/srcML/test/parser/testsuite', section = 'Pinned Items' },
   { name = 'Grammars',      action = 'e ~/src/grammars',                    section = 'Pinned Items' },

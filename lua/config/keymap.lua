@@ -22,15 +22,6 @@ vim.keymap.set('n', '<Space>', 'w', { desc = 'Alternative word' })
 vim.keymap.set('n', '<leader>u', ':lua vim.pack.update()<CR>', { desc = 'Update packages' })
 vim.keymap.set('n', '<leader>e', ':Oil<CR>', { desc = 'Open file explorer' })
 
-local function open_tasks()
-  local current_directory = vim.fn.getcwd()
-  vim.cmd('tcd ' .. todo_dir)
-  vim.cmd('Tuxedo')
-  vim.cmd('cd ' .. current_directory)
-end
-
-vim.keymap.set('n', '<leader>x', function() open_tasks() end, { desc = 'Open task manager' })
-
 -- lsp integration
 vim.keymap.set('n', '<leader>rn', vim.lsp.buf.rename, { desc = 'Rename identifier' })
 vim.keymap.set('n', '<leader>df', vim.lsp.buf.definition, { desc = 'Go to definition' })
