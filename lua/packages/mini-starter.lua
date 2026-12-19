@@ -9,8 +9,6 @@ local pinned_items = {
   { name = 'Source',        action = 'e ~/src',                             section = 'Pinned Items' },
   { name = 'Documents',     action = 'e ~/Documents',                       section = 'Pinned Items' },
   { name = 'Neovim Config', action = 'e ~/.config/nvim',                    section = 'Pinned Items' },
-  { name = 'srcML Tests',   action = 'e ~/src/srcML/test/parser/testsuite', section = 'Pinned Items' },
-  { name = 'Grammars',      action = 'e ~/src/grammars',                    section = 'Pinned Items' },
 }
 
 -- gets the current time and date
